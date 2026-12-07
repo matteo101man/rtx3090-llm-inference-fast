@@ -1,0 +1,60 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "share": "disabled",
+  "autoupdate": false,
+  "provider": {
+    "local-rtx3090": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Local RTX 3090 (Auto-Switch)",
+      "options": {
+        "baseURL": "http://127.0.0.1:8088/v1",
+        "apiKey": "local"
+      },
+      "models": {
+        "qwen38-27b-dflash2": {
+          "name": "Qwen3.8-27B Abliterated — DFlash2 (Fastest, 188K ctx)",
+          "tool_call": true,
+          "reasoning": true,
+          "attachment": true,
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "limit": {
+            "context": 188416,
+            "output": 16384
+          }
+        },
+        "qwen38-27b-mtp3": {
+          "name": "Qwen3.8-27B Abliterated — MTP-5 (Max 262K ctx)",
+          "tool_call": true,
+          "reasoning": true,
+          "attachment": true,
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "limit": {
+            "context": 262144,
+            "output": 16384
+          }
+        },
+        "inkling-2-mini-unbound-v3.1": {
+          "name": "Inkling-2-Mini-Unbound v3.1 (DFlash2 + Q8_0 KV, 131K ctx)",
+          "tool_call": true,
+          "reasoning": true,
+          "attachment": true,
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "limit": {
+            "context": 131072,
+            "output": 16384
+          }
+        }
+      }
+    }
+  },
+  "model": "local-rtx3090/qwen38-27b-dflash2"
+}

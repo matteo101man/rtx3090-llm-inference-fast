@@ -1,0 +1,20 @@
+# Model weights and binaries
+*.gguf
+*.ninfer
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.zip
+*.tar.gz
+*.exe
+*.dll
+*.pdb
+
+# Logs and local caches
+*.log
+.cache/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
